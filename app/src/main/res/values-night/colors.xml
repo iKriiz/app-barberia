@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="texto_servicio_barbero">@color/barber_dorado_claro</color>
+</resources>

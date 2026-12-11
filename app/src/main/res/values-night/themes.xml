@@ -1,0 +1,12 @@
+<resources>
+    <style name="Base.Theme.BarberiaCitasApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/barber_dorado_claro</item>
+        <item name="colorOnPrimary">@color/fondo_oscuro</item>
+        <item name="colorSecondary">@color/barber_dorado</item>
+        <item name="android:colorBackground">@color/fondo_oscuro</item>
+        <item name="colorSurface">@color/superficie_oscuro</item>
+        <item name="colorOnSurface">@color/texto_principal_oscuro</item>
+    </style>
+
+    <style name="Theme.BarberiaCitasApp" parent="Base.Theme.BarberiaCitasApp" />
+</resources>

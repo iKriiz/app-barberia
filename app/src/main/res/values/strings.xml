@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Barbería Filo &amp; Estilo</string>
+
+    <!-- Menú inferior -->
+    <string name="menu_citas">Citas</string>
+    <string name="menu_agendar">Agendar</string>
+    <string name="menu_ocultas">Ocultas</string>
+    <string name="menu_nosotros">Nosotros</string>
+
+    <!-- Títulos y etiquetas -->
+    <string name="titulo_citas">Citas agendadas</string>
+    <string name="titulo_agendar">Nueva cita</string>
+    <string name="titulo_editar">Editar cita</string>
+    <string name="titulo_ocultas">Citas ocultas</string>
+    <string name="titulo_nosotros">Nosotros</string>
+
+    <string name="hint_cliente">Nombre del cliente</string>
+    <string name="hint_telefono">Teléfono (opcional)</string>
+    <string name="hint_barbero">Barbero/a</string>
+    <string name="hint_servicio">Servicio (ej. Fade, Barba, Combo)</string>
+    <string name="hint_fecha">Fecha </string>
+    <string name="hint_hora">Hora </string>
+    <string name="hint_buscar">Buscar por cliente o servicio</string>
+
+    <!-- Botones y acciones -->
+    <string name="btn_guardar">Guardar cita</string>
+    <string name="btn_actualizar">Actualizar cita</string>
+    <string name="btn_seleccionar_foto">Foto de referencia</string>
+    <string name="accion_editar">Editar</string>
+    <string name="accion_ocultar">Ocultar</string>
+    <string name="accion_restaurar">Restaurar</string>
+    <string name="accion_eliminar">Eliminar</string>
+
+    <!-- Diálogos y Toast -->
+    <string name="dialogo_eliminar_titulo">Eliminar cita</string>
+    <string name="dialogo_eliminar_mensaje">¿Seguro que deseas eliminar esta cita de forma permanente?</string>
+    <string name="dialogo_confirmar">Sí, eliminar</string>
+    <string name="dialogo_cancelar">Cancelar</string>
+
+    <string name="toast_campos_requeridos">Completa cliente, servicio, fecha y hora</string>
+    <string name="toast_cita_guardada">Cita guardada correctamente</string>
+    <string name="toast_cita_actualizada">Cita actualizada</string>
+    <string name="toast_cita_ocultada">Cita movida a ocultas</string>
+    <string name="toast_cita_restaurada">Cita restaurada</string>
+    <string name="toast_cita_eliminada">Cita eliminada</string>
+    <string name="sin_citas">No hay citas para mostrar</string>
+
+    <!-- imagen y slogan -->
+    <string name="imagen_nosotros">Imagen nosotros</string>
+    <string name="eslogan_barberia">De un sueño a tu cabello</string>
+</resources>

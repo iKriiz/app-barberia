@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta principal de barbería -->
+    <color name="barber_dorado">#C6923A</color>
+    <color name="barber_dorado_oscuro">#9E7022</color>
+    <color name="barber_dorado_claro">#E5B96B</color>
+    <color name="texto_servicio_barbero">@color/barber_dorado_oscuro</color>
+
+    <!-- Tema claro -->
+    <color name="fondo_claro">#F8F7F4</color>
+    <color name="superficie_clara">#FFFFFF</color>
+    <color name="texto_principal_claro">#18181B</color>
+    <color name="texto_secundario_claro">#52525B</color>
+    <color name="borde_claro">#E4E4E7</color>
+
+    <!-- Tema oscuro -->
+    <color name="fondo_oscuro">#121214</color>
+    <color name="superficie_oscuro">#1E1E22</color>
+    <color name="texto_principal_oscuro">#F4F4F5</color>
+    <color name="texto_secundario_oscuro">#A1A1AA</color>
+    <color name="borde_oscuro">#2E2E34</color>
+
+    <!-- Estados -->
+    <color name="estado_oculto">#D97706</color>
+    <color name="estado_peligro">#DC2626</color>
+    <color name="blanco">#FFFFFF</color>
+
+    <!-- Paleta Barbería Clásica (Tema Claro) -->
+    <color name="barber_clasico_fondo">#FAF9F6</color>
+    <color name="barber_clasico_superficie">#FFFFFF</color>
+    <color name="barber_clasico_variante">#F1EFEA</color>
+    <color name="barber_clasico_azul">#1B3B6F</color>
+    <color name="barber_clasico_azul_suave">#DCE6F7</color>
+    <color name="barber_clasico_rojo">#B8292F</color>
+    <color name="barber_clasico_rojo_suave">#F9E1E2</color>
+    <color name="barber_clasico_dorado">#C58B2A</color>
+    <color name="barber_clasico_texto">#1A1C20</color>
+    <color name="barber_clasico_texto_sec">#4E545E</color>
+    <color name="barber_clasico_borde">#D8D2C7</color>
+</resources>

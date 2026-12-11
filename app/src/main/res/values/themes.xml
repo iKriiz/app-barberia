@@ -1,0 +1,24 @@
+<resources>
+    <style name="Theme.BarberiaCitasApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- posibles colores de barberias que podria usar -->
+        <item name="colorPrimary">@color/barber_clasico_azul</item>
+        <item name="colorOnPrimary">@color/barber_clasico_superficie</item>
+        <item name="colorPrimaryContainer">@color/barber_clasico_azul_suave</item>
+        <item name="colorOnPrimaryContainer">@color/barber_clasico_azul</item>
+
+        <item name="colorSecondary">@color/barber_clasico_rojo</item>
+        <item name="colorOnSecondary">@color/barber_clasico_superficie</item>
+        <item name="colorSecondaryContainer">@color/barber_clasico_rojo_suave</item>
+        <item name="colorOnSecondaryContainer">@color/barber_clasico_rojo</item>
+
+        <item name="colorTertiary">@color/barber_clasico_dorado</item>
+
+        <!-- Fondos y textos claros-->
+        <item name="android:colorBackground">@color/barber_clasico_fondo</item>
+        <item name="colorSurface">@color/barber_clasico_superficie</item>
+        <item name="colorSurfaceVariant">@color/barber_clasico_variante</item>
+        <item name="colorOnSurface">@color/barber_clasico_texto</item>
+        <item name="colorOnSurfaceVariant">@color/barber_clasico_texto_sec</item>
+        <item name="colorOutline">@color/barber_clasico_borde</item>
+    </style>
+</resources>
