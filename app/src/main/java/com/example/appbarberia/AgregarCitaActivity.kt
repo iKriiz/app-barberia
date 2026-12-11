@@ -1,5 +1,6 @@
 package com.example.appbarberia
 
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -9,6 +10,8 @@ import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
+import java.io.File
+import java.io.FileOutputStream
 
 class AgregarCitaActivity : ActivityBase() {
 
@@ -32,16 +35,13 @@ class AgregarCitaActivity : ActivityBase() {
         ActivityResultContracts.GetContent()
     ) { uri: Uri? ->
         if (uri != null) {
-            try {
-                contentResolver.takePersistableUriPermission(
-                    uri,
-                    Intent.FLAG_GRANT_READ_URI_PERMISSION
-                )
-            } catch (_: SecurityException) {
-                // Algunos proveedores de galería no otorgan permiso persistente; igual sirve durante la sesión
+            val fotoLocal = copiarFotoAlmacenamientoInterno(this, uri)
+            if (fotoLocal != null) {
+                fotoUriSeleccionada = fotoLocal
+                ivPreviewFoto.setImageURI(Uri.parse(fotoLocal))
+            } else {
+                Toast.makeText(this, "No se pudo cargar la imagen seleccionada", Toast.LENGTH_SHORT).show()
             }
-            fotoUriSeleccionada = uri.toString()
-            ivPreviewFoto.setImageURI(uri)
         }
     }
 
@@ -98,11 +98,39 @@ class AgregarCitaActivity : ActivityBase() {
         etHora.setText(cita.hora)
 
         if (!cita.fotoUri.isNullOrBlank()) {
+            val uriParse = Uri.parse(cita.fotoUri)
+            if (cita.fotoUri.startsWith("content://")) {
+                val fotoLocal = copiarFotoAlmacenamientoInterno(this, uriParse)
+                if (fotoLocal != null) {
+                    fotoUriSeleccionada = fotoLocal
+                }
+            }
             try {
-                ivPreviewFoto.setImageURI(Uri.parse(cita.fotoUri))
+                ivPreviewFoto.setImageURI(Uri.parse(fotoUriSeleccionada ?: cita.fotoUri))
             } catch (_: Exception) {
                 ivPreviewFoto.setImageResource(android.R.drawable.ic_menu_camera)
             }
+        }
+    }
+
+    private fun copiarFotoAlmacenamientoInterno(context: Context, uri: Uri): String? {
+        return try {
+            val directorioFotos = File(context.filesDir, "citas_fotos")
+            if (!directorioFotos.exists()) {
+                directorioFotos.mkdirs()
+            }
+            val nombreArchivo = "foto_${System.currentTimeMillis()}.jpg"
+            val archivoDestino = File(directorioFotos, nombreArchivo)
+
+            context.contentResolver.openInputStream(uri)?.use { inputStream ->
+                FileOutputStream(archivoDestino).use { outputStream ->
+                    inputStream.copyTo(outputStream)
+                }
+            }
+            Uri.fromFile(archivoDestino).toString()
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
         }
     }
 
